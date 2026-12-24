@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Al-Fanar Perfumes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><svg viewBox="0 0 24 24"><path d="M12 2L9 6h6l-3-4zm-4 6l-1 8h10l-1-8H8zm1 10v2h6v-2H9zm-2 3v1h10v-1H7z"/></svg>Al-Fanar</a>
+      <nav><ul class="nav-menu"><li><a href="collection.html?cat=solid">Solid Perfumes</a></li><li><a href="collection.html?cat=all">Shop</a></li><li><a href="collection.html?cat=premium">Premium Perfumes</a></li><li><a href="collection.html?cat=luxury">Luxury Perfumes</a></li></ul></nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="cartToggleBtn" aria-label="Open Cart"><svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M6 6L5 3H2"/></svg><span class="cart-badge">0</span></button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav"><a href="collection.html?cat=solid">Solid Perfumes</a><a href="collection.html?cat=all">Shop</a><a href="collection.html?cat=premium">Premium Perfumes</a><a href="collection.html?cat=luxury">Luxury Perfumes</a></div>
+  </header>
+  <main>
+    <section class="section"><div class="container"><div class="product-detail-grid" id="productDetailContainer"></div></div></section>
+    <section class="section" style="border-top:1px solid var(--border-soft);"><div class="container"><div class="section-header"><h2 class="section-title">You May Also Like</h2></div><div class="product-grid" id="relatedProductsGrid"></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom" style="border-top:none;padding-top:0;">&copy; 2026 Al-Fanar Perfumes &bull; Phone: [PLACEHOLDER_PHONE] &bull; Email: [PLACEHOLDER_EMAIL]</div></footer>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer"><div class="cart-header"><h2>Your Cart</h2><button class="cart-close" id="cartCloseBtn">&times;</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">[PLACEHOLDER]</span></div><button type="button" class="btn btn-whatsapp" id="whatsappOrderBtn">Order on WhatsApp</button></div></aside>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
