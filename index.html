@@ -7,6 +7,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png">
+  <link rel="apple-touch-icon" href="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,8 +23,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo" aria-label="Al-Fanar Perfumes Home">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L9 6h6l-3-4zm-4 6l-1 8h10l-1-8H8zm1 10v2h6v-2H9zm-2 3v1h10v-1H7z"/></svg>
-        Al-Fanar
+        <img src="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png" alt="Al-Fanar Perfumes" class="logo-img">
       </a>
       <nav aria-label="Main navigation">
         <ul class="nav-menu">
@@ -132,6 +133,7 @@
         <div class="tabs" id="bestSellerTabs">
           <button class="tab-btn active" data-filter="all">All</button>
           <button class="tab-btn" data-filter="solid">Solid Perfumes</button>
+          <button class="tab-btn" data-filter="mini-combos">Combo Packs</button>
           <button class="tab-btn" data-filter="premium">Premium</button>
           <button class="tab-btn" data-filter="luxury">Luxury</button>
           <button class="tab-btn" data-filter="roll-on">Roll-on Attar</button>
@@ -203,7 +205,7 @@
   <footer class="site-footer" id="footer">
     <div class="container footer-grid">
       <div>
-        <div class="logo" style="margin-bottom:0.75rem;"><svg viewBox="0 0 24 24"><path d="M12 2L9 6h6l-3-4zm-4 6l-1 8h10l-1-8H8zm1 10v2h6v-2H9zm-2 3v1h10v-1H7z"/></svg>Al-Fanar Perfumes</div>
+        <a href="index.html" class="logo" style="margin-bottom:0.75rem;" aria-label="Al-Fanar Perfumes Home"><img src="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png" alt="Al-Fanar Perfumes" class="footer-logo-img"></a>
         <p style="font-size:0.86rem;color:#dcd6c8;max-width:300px;">Timeless artisanal fragrances inspired by warmth, heritage, and quiet luxury.</p>
         <div class="social-icons"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="WhatsApp">WA</a></div>
       </div>
@@ -242,10 +244,10 @@
     <div class="cart-items" id="cartItems"></div>
     <div class="cart-footer">
       <div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">[PLACEHOLDER]</span></div>
+      <a href="checkout.html" class="btn btn-primary" style="width:100%;">Proceed to Checkout</a>
       <button type="button" class="btn btn-whatsapp" id="whatsappOrderBtn">Order on WhatsApp</button>
     </div>
   </aside>
-  <script src="products.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

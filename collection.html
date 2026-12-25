@@ -7,13 +7,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png">
+  <link rel="apple-touch-icon" href="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="announcement-bar"><div class="announcement-track"><span>[PLACEHOLDER_OFFER] &mdash; Discover timeless fragrances by Al-Fanar Perfumes</span><span>[PLACEHOLDER_OFFER] &mdash; Complimentary gift wrapping available</span></div></div>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo"><svg viewBox="0 0 24 24"><path d="M12 2L9 6h6l-3-4zm-4 6l-1 8h10l-1-8H8zm1 10v2h6v-2H9zm-2 3v1h10v-1H7z"/></svg>Al-Fanar</a>
+      <a href="index.html" class="logo" aria-label="Al-Fanar Perfumes Home"><img src="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png" alt="Al-Fanar Perfumes" class="logo-img"></a>
       <nav><ul class="nav-menu"><li><a href="collection.html?cat=solid">Solid Perfumes</a></li><li><a href="collection.html?cat=all">Shop</a></li><li><a href="collection.html?cat=premium">Premium Perfumes</a></li><li><a href="collection.html?cat=luxury">Luxury Perfumes</a></li></ul></nav>
       <div class="header-actions">
         <button class="icon-btn" id="searchToggleBtn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg></button>
@@ -28,10 +30,9 @@
     <section class="page-banner"><div class="container"><h1 id="collectionTitle">All Fragrances</h1><p>Browse our curated selection of solid perfumes, attars, luxury oud blends, and home aromatics.</p></div></section>
     <section class="section"><div class="container"><div class="product-grid" id="collectionProductsGrid"></div></div></section>
   </main>
-  <footer class="site-footer"><div class="container footer-bottom" style="border-top:none;padding-top:0;">&copy; 2026 Al-Fanar Perfumes &bull; Phone: [PLACEHOLDER_PHONE] &bull; Email: [PLACEHOLDER_EMAIL]</div></footer>
+  <footer class="site-footer"><div class="container footer-bottom" style="border-top:none;padding-top:0;display:flex;flex-direction:column;align-items:center;gap:0.75rem;"><a href="index.html" class="logo" aria-label="Al-Fanar Perfumes Home"><img src="/assets/aistudio/logo_header_for_dark_background_33a9dc4d.png" alt="Al-Fanar Perfumes" class="footer-logo-img"></a><span>&copy; 2026 Al-Fanar Perfumes &bull; Phone: [PLACEHOLDER_PHONE] &bull; Email: [PLACEHOLDER_EMAIL]</span></div></footer>
   <div class="cart-backdrop" id="cartBackdrop"></div>
-  <aside class="cart-drawer" id="cartDrawer"><div class="cart-header"><h2>Your Cart</h2><button class="cart-close" id="cartCloseBtn">&times;</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">[PLACEHOLDER]</span></div><button type="button" class="btn btn-whatsapp" id="whatsappOrderBtn">Order on WhatsApp</button></div></aside>
-  <script src="products.js"></script>
+  <aside class="cart-drawer" id="cartDrawer"><div class="cart-header"><h2>Your Cart</h2><button class="cart-close" id="cartCloseBtn">&times;</button></div><div class="cart-items" id="cartItems"></div><div class="cart-footer"><div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">[PLACEHOLDER]</span></div><a href="checkout.html" class="btn btn-primary" style="width:100%;">Proceed to Checkout</a><button type="button" class="btn btn-whatsapp" id="whatsappOrderBtn">Order on WhatsApp</button></div></aside>
   <script src="script.js"></script>
 </body>
 </html>

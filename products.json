@@ -1,0 +1,2460 @@
+{
+  "store": {
+    "brandName": "Al-Fanar Perfumes",
+    "whatsappNumber": "[PLACEHOLDER_PHONE]",
+    "email": "[PLACEHOLDER_EMAIL]",
+    "address": "[PLACEHOLDER_ADDRESS]",
+    "announcement": "[PLACEHOLDER_OFFER] — Enjoy complimentary shipping on qualifying orders.",
+    "currency": "INR"
+  },
+  "bestSellerIds": [
+    "solid-black-oud",
+    "solid-white-oud",
+    "solid-shahi-oud",
+    "solid-ameer-al-oud"
+  ],
+  "newArrivalIds": [
+    "solid-rose",
+    "solid-jasmine",
+    "solid-sandal",
+    "solid-sabaya"
+  ],
+  "categories": [
+    {
+      "id": "solid",
+      "name": "Solid Perfumes",
+      "image": "/assets/aistudio/White_Oud_pocket_size_5f488e17.jpg"
+    },
+    {
+      "id": "mini-combos",
+      "name": "Combo Packs",
+      "image": "/assets/aistudio/Pack4_04_029d2e10.jpg"
+    },
+    {
+      "id": "pack-of-4",
+      "name": "Pack of 4 Combos",
+      "image": "/assets/aistudio/Pack4_01_802e8eae.jpg"
+    },
+    {
+      "id": "pack-of-6",
+      "name": "Pack of 6 Combos",
+      "image": "/assets/aistudio/Pack6_03_0607a95b.jpg"
+    },
+    {
+      "id": "premium",
+      "name": "Premium Perfumes",
+      "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury Perfumes",
+      "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "best-sellers",
+      "name": "Best Sellers",
+      "image": "/assets/aistudio/Black_Oud_pocket_size_2195c733.jpg"
+    },
+    {
+      "id": "exclusive",
+      "name": "Exclusive",
+      "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "bakhoor",
+      "name": "Bakhoor",
+      "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "roll-on",
+      "name": "Roll-on Attar",
+      "image": "https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "car-perfume",
+      "name": "Car Perfume",
+      "image": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "incense",
+      "name": "Incense Sticks",
+      "image": "https://images.unsplash.com/photo-1602928321679-560bb453f190?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "gift-sets",
+      "name": "Gift Sets",
+      "image": "https://images.unsplash.com/photo-1512777576244-b846ac3d816f?auto=format&fit=crop&w=400&q=80"
+    }
+  ],
+  "products": [
+    {
+      "id": "solid-active",
+      "name": "Active Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Active Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Active_pocket_size_20c148b8.jpg",
+      "images": [
+        "/assets/aistudio/Active_pocket_size_20c148b8.jpg",
+        "/assets/aistudio/Active_jasmine_open_tin_bda3d288.jpg",
+        "/assets/aistudio/Active_model_woman_422ba1fb.jpg",
+        "/assets/aistudio/Active_model_man_f4388cf5.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-ameer-al-oud",
+      "name": "Ameer Al Oud Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Ameer Al Oud Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Ameer_Al_Oud_pocket_size_b0213f0c.jpg",
+      "images": [
+        "/assets/aistudio/Ameer_Al_Oud_pocket_size_b0213f0c.jpg",
+        "/assets/aistudio/Ameer_Al_Oud_jasmine_open_tin_ca33bb45.jpg",
+        "/assets/aistudio/Ameer_Al_Oud_model_woman_cefc6021.jpg",
+        "/assets/aistudio/Ameer_Al_Oud_model_man_937af65a.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-beauty",
+      "name": "Beauty Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Beauty Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Beauty_pocket_size_02900756.jpg",
+      "images": [
+        "/assets/aistudio/Beauty_pocket_size_02900756.jpg",
+        "/assets/aistudio/Beauty_jasmine_open_tin_5549d8cf.jpg",
+        "/assets/aistudio/Beauty_model_woman_732e1b43.jpg",
+        "/assets/aistudio/Beauty_model_man_ce8057d1.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-biscuit",
+      "name": "Biscuit Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Biscuit Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Biscuit_pocket_size_6ba2907e.jpg",
+      "images": [
+        "/assets/aistudio/Biscuit_pocket_size_6ba2907e.jpg",
+        "/assets/aistudio/Biscuit_jasmine_open_tin_23c3c873.jpg",
+        "/assets/aistudio/Biscuit_model_woman_1e337b91.jpg",
+        "/assets/aistudio/Biscuit_model_man_326c39af.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-black-oud",
+      "name": "Black Oud Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Black Oud Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Black_Oud_pocket_size_2195c733.jpg",
+      "images": [
+        "/assets/aistudio/Black_Oud_pocket_size_2195c733.jpg",
+        "/assets/aistudio/Black_Oud_jasmine_open_tin_5026e8f8.jpg",
+        "/assets/aistudio/Black_Oud_model_woman_a5f238f1.jpg",
+        "/assets/aistudio/Black_Oud_model_man_47376a69.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-blue-berry",
+      "name": "Blue Berry Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Blue Berry Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Blue_Berry_pocket_size_cfe01874.jpg",
+      "images": [
+        "/assets/aistudio/Blue_Berry_pocket_size_cfe01874.jpg",
+        "/assets/aistudio/Blue_Berry_jasmine_open_tin_64d6e819.jpg",
+        "/assets/aistudio/Blue_Berry_model_woman_0641f97a.jpg",
+        "/assets/aistudio/Blue_Berry_model_man_0247d57e.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-blue-lady",
+      "name": "Blue Lady Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Blue Lady Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Blue_Lady_pocket_size_571ba86d.jpg",
+      "images": [
+        "/assets/aistudio/Blue_Lady_pocket_size_571ba86d.jpg",
+        "/assets/aistudio/Blue_Lady_jasmine_open_tin_0337dc90.jpg",
+        "/assets/aistudio/Blue_Lady_model_woman_144b863e.jpg",
+        "/assets/aistudio/Blue_Lady_model_man_42865f77.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-butterfly",
+      "name": "Butterfly Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Butterfly Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Butterfly_pocket_size_c02ce195.jpg",
+      "images": [
+        "/assets/aistudio/Butterfly_pocket_size_c02ce195.jpg",
+        "/assets/aistudio/Butterfly_jasmine_open_tin_6ed58152.jpg",
+        "/assets/aistudio/Butterfly_model_woman_0fcd18a4.jpg",
+        "/assets/aistudio/Butterfly_model_man_4b77a728.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-champion",
+      "name": "Champion Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Champion Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Champion_pocket_size_1cae0ff6.jpg",
+      "images": [
+        "/assets/aistudio/Champion_pocket_size_1cae0ff6.jpg",
+        "/assets/aistudio/Champion_jasmine_open_tin_b13eedf7.jpg",
+        "/assets/aistudio/Champion_model_woman_5d4c510d.jpg",
+        "/assets/aistudio/Champion_model_man_9324da68.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-chanter",
+      "name": "Chanter Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Chanter Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Chanter_pocket_size_c4e84ed4.jpg",
+      "images": [
+        "/assets/aistudio/Chanter_pocket_size_c4e84ed4.jpg",
+        "/assets/aistudio/Chanter_jasmine_open_tin_62f9deb3.jpg",
+        "/assets/aistudio/Chanter_model_woman_6e9eef21.jpg",
+        "/assets/aistudio/Chanter_model_man_e72e16df.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-chelsea",
+      "name": "Chelsea Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Chelsea Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Chelsea_pocket_size_348e834d.jpg",
+      "images": [
+        "/assets/aistudio/Chelsea_pocket_size_348e834d.jpg",
+        "/assets/aistudio/Chelsea_jasmine_open_tin_72d9b226.jpg",
+        "/assets/aistudio/Chelsea_model_woman_7fb14b74.jpg",
+        "/assets/aistudio/Chelsea_model_man_dc65bb99.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-classic",
+      "name": "Classic Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Classic Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Classic_pocket_size_dd70b848.jpg",
+      "images": [
+        "/assets/aistudio/Classic_pocket_size_dd70b848.jpg",
+        "/assets/aistudio/Classic_jasmine_open_tin_3d6e09c9.jpg",
+        "/assets/aistudio/Classic_model_woman_ed5dbdd0.jpg",
+        "/assets/aistudio/Classic_model_man_33f81402.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-cobra",
+      "name": "Cobra Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Cobra Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Cobra_pocket_size_1553f28d.jpg",
+      "images": [
+        "/assets/aistudio/Cobra_pocket_size_1553f28d.jpg",
+        "/assets/aistudio/Cobra_jasmine_open_tin_34516457.jpg",
+        "/assets/aistudio/Cobra_model_woman_bbf248f4.jpg",
+        "/assets/aistudio/Cobra_model_man_64aaac6e.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-deos",
+      "name": "Deos Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Deos Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Deos_pocket_size_a8a0e334.jpg",
+      "images": [
+        "/assets/aistudio/Deos_pocket_size_a8a0e334.jpg",
+        "/assets/aistudio/Deos_jasmine_open_tin_9905e518.jpg",
+        "/assets/aistudio/Deos_model_woman_a4e2f0a8.jpg",
+        "/assets/aistudio/Deos_model_man_4dbf6075.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-e-love",
+      "name": "E Love Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar E Love Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "E_Love_pocket_size_6861c9e5.jpg",
+      "images": [
+        "/assets/aistudio/E_Love_pocket_size_6861c9e5.jpg",
+        "/assets/aistudio/E_Love_jasmine_open_tin_a37b88f3.jpg",
+        "/assets/aistudio/E_Love_model_woman_50835043.jpg",
+        "/assets/aistudio/E_Love_model_man_ea3d1482.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-emirates",
+      "name": "Emirates Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Emirates Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Emirates_pocket_size_32fc7c84.jpg",
+      "images": [
+        "/assets/aistudio/Emirates_pocket_size_32fc7c84.jpg",
+        "/assets/aistudio/Emirates_jasmine_open_tin_9cd9b8b4.jpg",
+        "/assets/aistudio/Emirates_model_woman_8584f941.jpg",
+        "/assets/aistudio/Emirates_model_man_6e81c5c9.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-faz",
+      "name": "Faz Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Faz Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Faz_pocket_size_274c9d0f.jpg",
+      "images": [
+        "/assets/aistudio/Faz_pocket_size_274c9d0f.jpg",
+        "/assets/aistudio/Faz_jasmine_open_tin_a4a259bb.jpg",
+        "/assets/aistudio/Faz_model_woman_38b1d52d.jpg",
+        "/assets/aistudio/Faz_model_man_f333fb03.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-frost",
+      "name": "Frost Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Frost Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Frost_pocket_size_4ddc5b2f.jpg",
+      "images": [
+        "/assets/aistudio/Frost_pocket_size_4ddc5b2f.jpg",
+        "/assets/aistudio/Frost_jasmine_open_tin_961439fc.jpg",
+        "/assets/aistudio/Frost_model_woman_8873a2bd.jpg",
+        "/assets/aistudio/Frost_model_man_f8ea64e4.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-fruity-musk",
+      "name": "Fruity Musk Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Fruity Musk Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Fruity_Musk_pocket_size_b38bebab.jpg",
+      "images": [
+        "/assets/aistudio/Fruity_Musk_pocket_size_b38bebab.jpg",
+        "/assets/aistudio/Fruity_Musk_jasmine_open_tin_4b6d73fb.jpg",
+        "/assets/aistudio/Fruity_Musk_model_woman_80cd62df.jpg",
+        "/assets/aistudio/Fruity_Musk_model_man_f07f26e5.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-hhh",
+      "name": "HHH Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar HHH Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "HHH_pocket_size_aeeee170.jpg",
+      "images": [
+        "/assets/aistudio/HHH_pocket_size_aeeee170.jpg",
+        "/assets/aistudio/HHH_jasmine_open_tin_81b9942d.jpg",
+        "/assets/aistudio/HHH_model_woman_60ac9b56.jpg",
+        "/assets/aistudio/HHH_model_man_d628ac1e.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-indigo-blue",
+      "name": "Indigo Blue Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Indigo Blue Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Indigo_Blue_pocket_size_aa0d5d73.jpg",
+      "images": [
+        "/assets/aistudio/Indigo_Blue_pocket_size_aa0d5d73.jpg",
+        "/assets/aistudio/Indigo_Blue_jasmine_open_tin_5a12bf90.jpg",
+        "/assets/aistudio/Indigo_Blue_model_woman_b101bbd7.jpg",
+        "/assets/aistudio/Indigo_Blue_model_man_787971bc.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-jaaz",
+      "name": "Jaaz Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Jaaz Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Jaaz_pocket_size_c786ce95.jpg",
+      "images": [
+        "/assets/aistudio/Jaaz_pocket_size_c786ce95.jpg",
+        "/assets/aistudio/Jaaz_jasmine_open_tin_0928e849.jpg",
+        "/assets/aistudio/Jaaz_model_woman_acb055ca.jpg",
+        "/assets/aistudio/Jaaz_model_man_868cf16f.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-jasmine",
+      "name": "Jasmine Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Jasmine Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Jasmine_pocket_size_c55fa749.jpg",
+      "images": [
+        "/assets/aistudio/Jasmine_pocket_size_c55fa749.jpg",
+        "/assets/aistudio/Jasmine_jasmine_open_tin_8000b27c.jpg",
+        "/assets/aistudio/Jasmine_model_woman_0a886fbe.jpg",
+        "/assets/aistudio/Jasmine_model_man_05cd65e8.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-javadu",
+      "name": "Javadu Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Javadu Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Javadu_pocket_size_5940db52.jpg",
+      "images": [
+        "/assets/aistudio/Javadu_pocket_size_5940db52.jpg",
+        "/assets/aistudio/Javadu_jasmine_open_tin_ebe12291.jpg",
+        "/assets/aistudio/Javadu_model_woman_ec7a2670.jpg",
+        "/assets/aistudio/Javadu_model_man_416dcf2b.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-jordan",
+      "name": "Jordan Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Jordan Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Jordan_pocket_size_55602e28.jpg",
+      "images": [
+        "/assets/aistudio/Jordan_pocket_size_55602e28.jpg",
+        "/assets/aistudio/Jordan_jasmine_open_tin_89b2e780.jpg",
+        "/assets/aistudio/Jordan_model_woman_6bd603fc.jpg",
+        "/assets/aistudio/Jordan_model_man_1311c901.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-kasturi",
+      "name": "Kasturi Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Kasturi Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Kasturi_pocket_size_2a4a20e8.jpg",
+      "images": [
+        "/assets/aistudio/Kasturi_pocket_size_2a4a20e8.jpg",
+        "/assets/aistudio/Kasturi_jasmine_open_tin_6452d9cd.jpg",
+        "/assets/aistudio/Kasturi_model_woman_44eb4daf.jpg",
+        "/assets/aistudio/Kasturi_model_man_cff63bdb.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-lime-splash",
+      "name": "Lime Splash Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Lime Splash Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Lime_Splash_pocket_size_872ff146.jpg",
+      "images": [
+        "/assets/aistudio/Lime_Splash_pocket_size_872ff146.jpg",
+        "/assets/aistudio/Lime_Splash_jasmine_open_tin_6f30c014.jpg",
+        "/assets/aistudio/Lime_Splash_model_woman_97e1c75d.jpg",
+        "/assets/aistudio/Lime_Splash_model_man_9bb1dc43.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-lovely",
+      "name": "Lovely Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Lovely Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Lovely_pocket_size_15a2438c.jpg",
+      "images": [
+        "/assets/aistudio/Lovely_pocket_size_15a2438c.jpg",
+        "/assets/aistudio/Lovely_jasmine_open_tin_3e6b5352.jpg",
+        "/assets/aistudio/Lovely_model_woman_e83e570b.jpg",
+        "/assets/aistudio/Lovely_model_man_fecaf38d.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-madeena",
+      "name": "Madeena Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Madeena Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Madeena_pocket_size_967fdb3e.jpg",
+      "images": [
+        "/assets/aistudio/Madeena_pocket_size_967fdb3e.jpg",
+        "/assets/aistudio/Madeena_jasmine_open_tin_9bb7973f.jpg",
+        "/assets/aistudio/Madeena_model_woman_8a95a46a.jpg",
+        "/assets/aistudio/Madeena_model_man_7a931954.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-mariyam",
+      "name": "Mariyam Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Mariyam Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Mariyam_pocket_size_2e226ac6.jpg",
+      "images": [
+        "/assets/aistudio/Mariyam_pocket_size_2e226ac6.jpg",
+        "/assets/aistudio/Mariyam_jasmine_open_tin_92e43fb2.jpg",
+        "/assets/aistudio/Mariyam_model_woman_23d2f3e5.jpg",
+        "/assets/aistudio/Mariyam_model_man_f5fa2bed.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-marjan",
+      "name": "Marjan Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Marjan Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Marjan_pocket_size_3a5f766c.jpg",
+      "images": [
+        "/assets/aistudio/Marjan_pocket_size_3a5f766c.jpg",
+        "/assets/aistudio/Marjan_jasmine_open_tin_510b002d.jpg",
+        "/assets/aistudio/Marjan_model_woman_c4bb75f6.jpg",
+        "/assets/aistudio/Marjan_model_man_d6e5e85b.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-mist",
+      "name": "Mist Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Mist Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Mist_pocket_size_486d635e.jpg",
+      "images": [
+        "/assets/aistudio/Mist_pocket_size_486d635e.jpg",
+        "/assets/aistudio/Mist_jasmine_open_tin_21d4a1fe.jpg",
+        "/assets/aistudio/Mist_model_woman_06e36873.jpg",
+        "/assets/aistudio/Mist_model_man_92c8d63c.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-musk-rizali",
+      "name": "Musk Rizali Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Musk Rizali Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Musk_Rizali_pocket_size_0f180992.jpg",
+      "images": [
+        "/assets/aistudio/Musk_Rizali_pocket_size_0f180992.jpg",
+        "/assets/aistudio/Musk_Rizali_jasmine_open_tin_14c09033.jpg",
+        "/assets/aistudio/Musk_Rizali_model_woman_64474381.jpg",
+        "/assets/aistudio/Musk_Rizali_model_man_84ec67e8.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-open-air",
+      "name": "Open Air Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Open Air Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Open_Air_pocket_size_9178f5fa.jpg",
+      "images": [
+        "/assets/aistudio/Open_Air_pocket_size_9178f5fa.jpg",
+        "/assets/aistudio/Open_Air_jasmine_open_tin_47e732c5.jpg",
+        "/assets/aistudio/Open_Air_model_woman_743e9be6.jpg",
+        "/assets/aistudio/Open_Air_model_man_7de0d1be.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-papaya",
+      "name": "Papaya Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Papaya Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Papaya_pocket_size_298b9c2a.jpg",
+      "images": [
+        "/assets/aistudio/Papaya_pocket_size_298b9c2a.jpg",
+        "/assets/aistudio/Papaya_jasmine_open_tin_3610e72c.jpg",
+        "/assets/aistudio/Papaya_model_woman_365e3a1d.jpg",
+        "/assets/aistudio/Papaya_model_man_417a0821.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-rose",
+      "name": "Rose Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Rose Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Rose_pocket_size_0617d100.jpg",
+      "images": [
+        "/assets/aistudio/Rose_pocket_size_0617d100.jpg",
+        "/assets/aistudio/Rose_jasmine_open_tin_3b4ba00a.jpg",
+        "/assets/aistudio/Rose_model_woman_51be829f.jpg",
+        "/assets/aistudio/Rose_model_man_d84e4451.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-royal-oasis",
+      "name": "Royal Oasis Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Royal Oasis Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Royal_Oasis_pocket_size_07dca662.jpg",
+      "images": [
+        "/assets/aistudio/Royal_Oasis_pocket_size_07dca662.jpg",
+        "/assets/aistudio/Royal_Oasis_jasmine_open_tin_29fabab5.jpg",
+        "/assets/aistudio/Royal_Oasis_model_woman_4260ecb7.jpg",
+        "/assets/aistudio/Royal_Oasis_model_man_fb399770.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-royal-prophecy",
+      "name": "Royal Prophecy Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Royal Prophecy Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Royal_Prophecy_pocket_size_2536ccc9.jpg",
+      "images": [
+        "/assets/aistudio/Royal_Prophecy_pocket_size_2536ccc9.jpg",
+        "/assets/aistudio/Royal_Prophecy_jasmine_open_tin_77b4c00a.jpg",
+        "/assets/aistudio/Royal_Prophecy_model_woman_3b30f496.jpg",
+        "/assets/aistudio/Royal_Prophecy_model_man_6be7a59a.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-sabaya",
+      "name": "Sabaya Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Sabaya Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Sabaya_pocket_size_1e7f803a.jpg",
+      "images": [
+        "/assets/aistudio/Sabaya_pocket_size_1e7f803a.jpg",
+        "/assets/aistudio/Sabaya_jasmine_open_tin_d1571941.jpg",
+        "/assets/aistudio/Sabaya_model_woman_a866c3ce.jpg",
+        "/assets/aistudio/Sabaya_model_man_9e3f873c.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-sandal",
+      "name": "Sandal Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Sandal Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Sandal_pocket_size_04bcf217.jpg",
+      "images": [
+        "/assets/aistudio/Sandal_pocket_size_04bcf217.jpg",
+        "/assets/aistudio/Sandal_jasmine_open_tin_90e7ac50.jpg",
+        "/assets/aistudio/Sandal_model_woman_329dee04.jpg",
+        "/assets/aistudio/Sandal_model_man_c8df0801.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-shahi-oud",
+      "name": "Shahi Oud Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Shahi Oud Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Shahi_Oud_pocket_size_2a69907c.jpg",
+      "images": [
+        "/assets/aistudio/Shahi_Oud_pocket_size_2a69907c.jpg",
+        "/assets/aistudio/Shahi_Oud_jasmine_open_tin_5fdf76df.jpg",
+        "/assets/aistudio/Shahi_Oud_model_woman_3b133630.jpg",
+        "/assets/aistudio/Shahi_Oud_model_man_b9fd6994.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-signature",
+      "name": "Signature Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Signature Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Signature_pocket_size_5e1db986.jpg",
+      "images": [
+        "/assets/aistudio/Signature_pocket_size_5e1db986.jpg",
+        "/assets/aistudio/Signature_jasmine_open_tin_195876e2.jpg",
+        "/assets/aistudio/Signature_model_woman_ceb382bd.jpg",
+        "/assets/aistudio/Signature_model_man_6695b631.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-soft",
+      "name": "Soft Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Soft Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Soft_pocket_size_85bcde46.jpg",
+      "images": [
+        "/assets/aistudio/Soft_pocket_size_85bcde46.jpg",
+        "/assets/aistudio/Soft_jasmine_open_tin_e72df802.jpg",
+        "/assets/aistudio/Soft_model_woman_b5ea34ca.jpg",
+        "/assets/aistudio/Soft_model_man_b43e3e36.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-soft-petal",
+      "name": "Soft Petal Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Soft Petal Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Soft_Petal_pocket_size_9ac7c3a5.jpg",
+      "images": [
+        "/assets/aistudio/Soft_Petal_pocket_size_9ac7c3a5.jpg",
+        "/assets/aistudio/Soft_Petal_jasmine_open_tin_63ceb44b.jpg",
+        "/assets/aistudio/Soft_Petal_model_woman_90534a94.jpg",
+        "/assets/aistudio/Soft_Petal_model_man_704b1596.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-solid",
+      "name": "Solid Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Solid Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Solid_pocket_size_0a6a7632.jpg",
+      "images": [
+        "/assets/aistudio/Solid_pocket_size_0a6a7632.jpg",
+        "/assets/aistudio/Solid_jasmine_open_tin_e64cd6a7.jpg",
+        "/assets/aistudio/Solid_model_woman_26da9f44.jpg",
+        "/assets/aistudio/Solid_model_man_13ed6130.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-sport-club",
+      "name": "Sport Club Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Sport Club Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Sport_Club_pocket_size_7e768647.jpg",
+      "images": [
+        "/assets/aistudio/Sport_Club_pocket_size_7e768647.jpg",
+        "/assets/aistudio/Sport_Club_jasmine_open_tin_35c4d805.jpg",
+        "/assets/aistudio/Sport_Club_model_woman_a5ec245b.jpg",
+        "/assets/aistudio/Sport_Club_model_man_24b226a7.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-sultan",
+      "name": "Sultan Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Sultan Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Sultan_pocket_size_29e9e892.jpg",
+      "images": [
+        "/assets/aistudio/Sultan_pocket_size_29e9e892.jpg",
+        "/assets/aistudio/Sultan_jasmine_open_tin_906de2f8.jpg",
+        "/assets/aistudio/Sultan_model_woman_60f30fe9.jpg",
+        "/assets/aistudio/Sultan_model_man_f9fc3d53.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-talc-fresh",
+      "name": "Talc Fresh Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Talc Fresh Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Talc_Fresh_pocket_size_e90df3db.jpg",
+      "images": [
+        "/assets/aistudio/Talc_Fresh_pocket_size_e90df3db.jpg",
+        "/assets/aistudio/Talc_Fresh_jasmine_open_tin_2b520d56.jpg",
+        "/assets/aistudio/Talc_Fresh_model_woman_89b45b77.jpg",
+        "/assets/aistudio/Talc_Fresh_model_man_f17bf16f.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-white-oud",
+      "name": "White Oud Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar White Oud Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "White_Oud_pocket_size_5f488e17.jpg",
+      "images": [
+        "/assets/aistudio/White_Oud_pocket_size_5f488e17.jpg",
+        "/assets/aistudio/White_Oud_jasmine_open_tin_828d563e.jpg",
+        "/assets/aistudio/White_Oud_model_woman_3451c915.jpg",
+        "/assets/aistudio/White_Oud_model_man_5fbb058c.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-wild-black",
+      "name": "Wild Black Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Wild Black Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "Wild_Black_pocket_size_a39e8976.jpg",
+      "images": [
+        "/assets/aistudio/Wild_Black_pocket_size_a39e8976.jpg",
+        "/assets/aistudio/Wild_Black_jasmine_open_tin_6c1f93dc.jpg",
+        "/assets/aistudio/Wild_Black_model_woman_3543a9b1.jpg",
+        "/assets/aistudio/Wild_Black_model_man_42f3a65b.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "solid-zx",
+      "name": "ZX Perfumed Cream",
+      "category": "solid",
+      "tags": [
+        "solid"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar ZX Perfumed Cream. The aluminum container protects the fragrance and helps preserve the scent for a long-lasting experience. Hypoallergenic, Sulphate Free, Cruelty Free, Paraben Free.",
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Single Tin"
+      ],
+      "imageFilename": "ZX_pocket_size_06258637.jpg",
+      "images": [
+        "/assets/aistudio/ZX_pocket_size_06258637.jpg",
+        "/assets/aistudio/ZX_jasmine_open_tin_f7a54406.jpg",
+        "/assets/aistudio/ZX_model_woman_a62314b7.jpg",
+        "/assets/aistudio/ZX_model_man_84fcf345.jpg"
+      ],
+      "badge": ""
+    },
+    {
+      "id": "combo-pack4-01",
+      "name": "Perfumed Cream Combo — Pack of 4 (#01)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Rose, Jasmine, Mariyam, Soft Petal.",
+      "includedItems": [
+        "Rose",
+        "Jasmine",
+        "Mariyam",
+        "Soft Petal"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_01_802e8eae.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_01_802e8eae.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-02",
+      "name": "Perfumed Cream Combo — Pack of 4 (#02)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Chanter, Soft, Butterfly, Blue Lady.",
+      "includedItems": [
+        "Chanter",
+        "Soft",
+        "Butterfly",
+        "Blue Lady"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_02_5252f6a4.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_02_5252f6a4.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-03",
+      "name": "Perfumed Cream Combo — Pack of 4 (#03)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Lovely, Sabaya, Beauty, E Love.",
+      "includedItems": [
+        "Lovely",
+        "Sabaya",
+        "Beauty",
+        "E Love"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_03_53a54cd6.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_03_53a54cd6.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-04",
+      "name": "Perfumed Cream Combo — Pack of 4 (#04)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Black Oud, White Oud, Shahi Oud, Ameer Al Oud.",
+      "includedItems": [
+        "Black Oud",
+        "White Oud",
+        "Shahi Oud",
+        "Ameer Al Oud"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_04_029d2e10.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_04_029d2e10.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-05",
+      "name": "Perfumed Cream Combo — Pack of 4 (#05)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Sultan, Royal Oasis, Royal Prophecy, Kasturi.",
+      "includedItems": [
+        "Sultan",
+        "Royal Oasis",
+        "Royal Prophecy",
+        "Kasturi"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_05_8745ca40.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_05_8745ca40.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-06",
+      "name": "Perfumed Cream Combo — Pack of 4 (#06)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Javadu, Sandal, Madeena, Emirates.",
+      "includedItems": [
+        "Javadu",
+        "Sandal",
+        "Madeena",
+        "Emirates"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_06_0c1eed27.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_06_0c1eed27.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-07",
+      "name": "Perfumed Cream Combo — Pack of 4 (#07)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Marjan, Musk Rizali, Frost, Deos.",
+      "includedItems": [
+        "Marjan",
+        "Musk Rizali",
+        "Frost",
+        "Deos"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_07_6150afb7.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_07_6150afb7.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-08",
+      "name": "Perfumed Cream Combo — Pack of 4 (#08)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Mist, Open Air, Lime Splash, Jaaz.",
+      "includedItems": [
+        "Mist",
+        "Open Air",
+        "Lime Splash",
+        "Jaaz"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_08_beb6357b.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_08_beb6357b.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-09",
+      "name": "Perfumed Cream Combo — Pack of 4 (#09)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Solid, Classic, Indigo Blue, Papaya.",
+      "includedItems": [
+        "Solid",
+        "Classic",
+        "Indigo Blue",
+        "Papaya"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_09_b4704907.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_09_b4704907.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-10",
+      "name": "Perfumed Cream Combo — Pack of 4 (#10)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Blue Berry, Fruity Musk, Biscuit, Talc Fresh.",
+      "includedItems": [
+        "Blue Berry",
+        "Fruity Musk",
+        "Biscuit",
+        "Talc Fresh"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_10_e5867fc7.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_10_e5867fc7.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-11",
+      "name": "Perfumed Cream Combo — Pack of 4 (#11)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Active, Champion, Sport Club, Cobra.",
+      "includedItems": [
+        "Active",
+        "Champion",
+        "Sport Club",
+        "Cobra"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_11_91134628.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_11_91134628.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-12",
+      "name": "Perfumed Cream Combo — Pack of 4 (#12)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: ZX, Faz, Jordan, Wild Black.",
+      "includedItems": [
+        "ZX",
+        "Faz",
+        "Jordan",
+        "Wild Black"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_12_06f7794f.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_12_06f7794f.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack4-13",
+      "name": "Perfumed Cream Combo — Pack of 4 (#13)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-4"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 4). Includes: Chelsea, Signature, HHH, Rose.",
+      "includedItems": [
+        "Chelsea",
+        "Signature",
+        "HHH",
+        "Rose"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 4"
+      ],
+      "imageFilename": "Pack4_13_07dae927.jpg",
+      "images": [
+        "/assets/aistudio/Pack4_13_07dae927.jpg"
+      ],
+      "badge": "Pack of 4"
+    },
+    {
+      "id": "combo-pack6-01",
+      "name": "Perfumed Cream Combo — Pack of 6 (#01)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Rose, Jasmine, Mariyam, Soft Petal, Chanter, Soft.",
+      "includedItems": [
+        "Rose",
+        "Jasmine",
+        "Mariyam",
+        "Soft Petal",
+        "Chanter",
+        "Soft"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_01_a47bbedd.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_01_a47bbedd.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-02",
+      "name": "Perfumed Cream Combo — Pack of 6 (#02)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Butterfly, Blue Lady, Lovely, Sabaya, Beauty, E Love.",
+      "includedItems": [
+        "Butterfly",
+        "Blue Lady",
+        "Lovely",
+        "Sabaya",
+        "Beauty",
+        "E Love"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_02_96ecf5d8.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_02_96ecf5d8.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-03",
+      "name": "Perfumed Cream Combo — Pack of 6 (#03)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Black Oud, White Oud, Shahi Oud, Ameer Al Oud, Sultan, Royal Oasis.",
+      "includedItems": [
+        "Black Oud",
+        "White Oud",
+        "Shahi Oud",
+        "Ameer Al Oud",
+        "Sultan",
+        "Royal Oasis"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_03_0607a95b.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_03_0607a95b.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-04",
+      "name": "Perfumed Cream Combo — Pack of 6 (#04)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Royal Prophecy, Kasturi, Javadu, Sandal, Madeena, Emirates.",
+      "includedItems": [
+        "Royal Prophecy",
+        "Kasturi",
+        "Javadu",
+        "Sandal",
+        "Madeena",
+        "Emirates"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_04_c55b96d6.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_04_c55b96d6.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-05",
+      "name": "Perfumed Cream Combo — Pack of 6 (#05)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Marjan, Musk Rizali, Frost, Deos, Mist, Open Air.",
+      "includedItems": [
+        "Marjan",
+        "Musk Rizali",
+        "Frost",
+        "Deos",
+        "Mist",
+        "Open Air"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_05_ce212074.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_05_ce212074.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-06",
+      "name": "Perfumed Cream Combo — Pack of 6 (#06)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Lime Splash, Jaaz, Solid, Classic, Indigo Blue, Papaya.",
+      "includedItems": [
+        "Lime Splash",
+        "Jaaz",
+        "Solid",
+        "Classic",
+        "Indigo Blue",
+        "Papaya"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_06_dacbc7e4.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_06_dacbc7e4.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-07",
+      "name": "Perfumed Cream Combo — Pack of 6 (#07)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Blue Berry, Fruity Musk, Biscuit, Talc Fresh, Active, Champion.",
+      "includedItems": [
+        "Blue Berry",
+        "Fruity Musk",
+        "Biscuit",
+        "Talc Fresh",
+        "Active",
+        "Champion"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_07_96ff6a2d.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_07_96ff6a2d.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-08",
+      "name": "Perfumed Cream Combo — Pack of 6 (#08)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Sport Club, Cobra, ZX, Faz, Jordan, Wild Black.",
+      "includedItems": [
+        "Sport Club",
+        "Cobra",
+        "ZX",
+        "Faz",
+        "Jordan",
+        "Wild Black"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_08_2dd590a5.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_08_2dd590a5.jpg"
+      ],
+      "badge": "Pack of 6"
+    },
+    {
+      "id": "combo-pack6-09",
+      "name": "Perfumed Cream Combo — Pack of 6 (#09)",
+      "category": "mini-combos",
+      "tags": [
+        "mini-combos",
+        "pack-of-6"
+      ],
+      "price": "[PRICE_PENDING]",
+      "numericPrice": 0,
+      "sizePrices": {},
+      "currency": "INR",
+      "stockStatus": "in_stock",
+      "rating": "",
+      "description": "Al-Fanar Perfumes Perfumed Cream Combo (Pack of 6). Includes: Chelsea, Signature, HHH, Rose, Jasmine, Mariyam.",
+      "includedItems": [
+        "Chelsea",
+        "Signature",
+        "HHH",
+        "Rose",
+        "Jasmine",
+        "Mariyam"
+      ],
+      "notes": {
+        "top": "",
+        "heart": "",
+        "base": ""
+      },
+      "sizes": [
+        "Pack of 6"
+      ],
+      "imageFilename": "Pack6_09_e378135d.jpg",
+      "images": [
+        "/assets/aistudio/Pack6_09_e378135d.jpg"
+      ],
+      "badge": "Pack of 6"
+    }
+  ]
+}
